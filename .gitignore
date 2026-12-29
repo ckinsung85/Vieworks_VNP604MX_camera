@@ -1,0 +1,22 @@
+# Compiled programs and intermediate build files
+build/
+*.o
+*.d
+
+# Captured images and acquisition results
+data/
+
+# Local validation workspaces and downloaded SDK material
+.superpowers/
+
+# Editor and IDE state
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporary files, logs, and crash dumps
+*.tmp
+*.log
+core
+core.*

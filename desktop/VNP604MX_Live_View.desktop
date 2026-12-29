@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=VNP-604MX Live View
+Comment=Live focusing and image acquisition for the Vieworks VNP-604MX
+Exec=/home/comac/VNP60MX_image_grabber/scripts/launch_live_view.sh
+Path=/home/comac/VNP60MX_image_grabber
+Terminal=false
+StartupNotify=true
+Categories=Science;
